@@ -22,7 +22,7 @@ ____/______/______/______/______/_____"=.o|o_.--""___/______/______/______/____
 ''')
 print("Welcome, you have arrived at the Treasure Island, searching for the legendary treasure.\n")
 
-print("The road suddenly splits in two before you.")
+print("The road ahead splits into two paths, each leading into the unknown.")
 
 left_or_right = input("Do you go left or right?\n").lower()
 
