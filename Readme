@@ -1,0 +1,31 @@
+Python Treasure Island Game 🏝️
+
+A simple text-based adventure game built in Python where the player navigates through a series of decisions to reach the hidden treasure.
+This project was created as part of my Python learning journey to practice conditional logic and program flow.
+
+Purpose of the Project:
+
+This project focuses on understanding how decision trees and nested conditional statements control the flow of a program.
+Small projects like this help reinforce programming fundamentals while gradually improving problem-solving and code readability.
+
+Concepts Practiced:
+
+Python input() function
+if / elif / else conditional logic
+Nested conditionals
+Basic program flow
+User input handling
+
+Gameplay Overview:
+
+The player must make the right choices to reach the hidden treasure.
+Each choice changes the outcome of the story.
+
+Choose wisely — only one path leads to the treasure.
+
+Try the Game:
+
+Run the live version here:
+
+Replit:
+[Insert Replit Link]
